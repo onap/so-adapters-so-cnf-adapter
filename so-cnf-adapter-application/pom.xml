@@ -31,6 +31,9 @@
   <artifactId>so-cnf-adapter-application</artifactId>
   <version>1.17.4-SNAPSHOT</version>
   <name>SO CNF Application Jar</name>
+  <properties>
+    <cxf.version>4.1.9</cxf.version>
+  </properties>
   <build>
     <finalName>${project.artifactId}-${project.version}</finalName>
     <pluginManagement>
@@ -150,10 +153,12 @@
     <dependency>
       <groupId>org.apache.cxf</groupId>
       <artifactId>cxf-spring-boot-starter-jaxws</artifactId>
+      <version>${cxf.version}</version>
     </dependency>
     <dependency>
       <groupId>org.apache.cxf</groupId>
       <artifactId>cxf-spring-boot-starter-jaxrs</artifactId>
+      <version>${cxf.version}</version>
     </dependency>
     <dependency>
         <groupId>io.micrometer</groupId>
