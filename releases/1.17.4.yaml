@@ -1,0 +1,11 @@
+---
+distribution_type: 'container'
+container_release_tag: '1.17.4'
+project: 'so'
+log_dir: 'so-adapters-so-cnf-adapter-maven-docker-stage-master/863/'
+ref: '29c783a27eef2c4dbb4585105ba3fc8c73ec333d'
+containers:
+    - name: 'so/so-cnf-adapter'
+      version: '1.17.4-20261221T1544'
+    - name: 'so/so-cnfm-as-lcm'
+      version: '1.17.4-20261221T1544'
